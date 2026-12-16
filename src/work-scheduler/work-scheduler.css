@@ -1,0 +1,24 @@
+/*
+  Styles of the Work Scheduler (Tailwind CSS).
+
+  The Kraftcone website has its own, fixed set of styles. To make sure the
+  scheduler can't change the look of the website, every scheduler style only
+  works INSIDE the <div className="ws-app"> box (see WorkSchedulerApp.jsx):
+  Tailwind's classes are written inside ".ws-app { ... }".
+
+  source("./") → Tailwind only looks at the files in this folder (src/work-scheduler)
+  to find the classes it must make.
+*/
+@import "tailwindcss/theme.css" theme(reference);
+
+.ws-app {
+  /* Look of the scheduler: the same as when it was a separate app */
+  min-height: 100vh;
+  background-color: #fff;
+  color: #000;
+  color-scheme: light;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+
+  @tailwind utilities source("./");
+}
