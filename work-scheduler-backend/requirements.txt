@@ -1,0 +1,4 @@
+Django>=5.2,<7
+psycopg[binary]>=3.2
+# Runs Django on the real server (not needed on your computer)
+gunicorn>=23
